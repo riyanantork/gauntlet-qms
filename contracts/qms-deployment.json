@@ -1,0 +1,21 @@
+{
+  "chainId": 19480,
+  "escrow": "0x4AB78c102448A15043C8a74dd881de2E37D9CAb2",
+  "usdc": "0xb0e1dc5754D17B3afA3e264D4Ad092d99d5DF103",
+  "owner": "0x6566093770d83938A949D5BfC098872089173603",
+  "deployer": "0x6566093770d83938A949D5BfC098872089173603",
+  "testBountyId": 1,
+  "testMaker": "0x3641dd6B0AaaBBDa3d01d85C23D89856D61797F1",
+  "prizeUsdc": 5,
+  "gasTransferFromBurner": "1881402d7f048ff0f380caf522503afb6f37b608b530272740828e51b7e76d82",
+  "tx": {
+    "deployEscrow": "0xbb05336e8e4a7e2fb24d9907752c2fc666ffe19e429a303dec4e9d8283239610",
+    "mintUsdc": "0x018410488c4014e78b664d31d82754fd1dedcddec29c9add3921ce94031a9769",
+    "approve": "0xbe850df45a7ae54ba3ff2709e47395843d1abb8e7b52f5dc8db3a8190f036b93",
+    "createBounty": "0x4b4094578adc5976e0b9415ae3f6826d515adaaffbe3b87443570ce54c01dc0c",
+    "fundMakerGas": "0x8346eb799caa300ecdda270de2a13c9f908f847916470636b2d79298f7df5167",
+    "submitEntry": "0xdb131409fd64e88b9064fb96b41cf83ee4f14d4932af45c43afb50b29a7947f7",
+    "scoreEntry": "0xdf502d4914c81a91ae0dbf30b9e7b3dad215650e6b109826f1adaedb452ce795",
+    "finalize": "0x7bc9ed2cf5900bddfeaf1f741bfc6d6e9a1bf73d2bca5035dab149f9029db17b"
+  }
+}

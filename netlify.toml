@@ -1,0 +1,11 @@
+[build]
+  command = "bunx vite build"
+  publish = "dist"
+
+[build.environment]
+  VITE_ESCROW_ADDRESS = "0x4AB78c102448A15043C8a74dd881de2E37D9CAb2"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
